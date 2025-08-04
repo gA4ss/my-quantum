@@ -1,312 +1,235 @@
 <!DOCTYPE html>
-<html lang="zh-cn">
-<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=9766&amp;path=livereload" data-no-instant defer></script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>量子算法 - 量子计算博客</title>
-    <meta name="description" content="">
-    
-    
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-    <link href="/css/style.css" rel="stylesheet">
-    
-    
-    
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.0/dist/katex.min.css">
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.0/dist/katex.min.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.0/dist/contrib/auto-render.min.js"></script>
-    
-    
-    
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
-    
-    
-    
-    
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "量子计算博客",
-  "description": "专注于量子计算研究的技术博客",
-  "url": "http:\/\/localhost:9766\/",
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": "http:\/\/localhost:9766\/search/?q={search_term_string}",
-    "query-input": "required name=search_term_string"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "量子计算博客",
-  "url": "http:\/\/localhost:9766\/",
-  "logo": "http:\/\/localhost:9766\/images/logo.png",
-  "sameAs": [
-    "https:\/\/github.com\/your-username",
-    "https:\/\/twitter.com\/your-username",
-    "https:\/\/linkedin.com\/in\/your-username"
-  ]
-}
-</script>
- 
+<html lang="en" dir="auto">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=8822&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="noindex, nofollow">
+<title>量子算法 | 量子计算博客</title>
+<meta name="keywords" content="">
+<meta name="description" content="专注于量子计算研究的技术博客">
+<meta name="author" content="量子计算研究者">
+<link rel="canonical" href="http://localhost:8822/categories/%E9%87%8F%E5%AD%90%E7%AE%97%E6%B3%95/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.36819bea596090d8b48cf10d9831382996197aa7e4fc86f792f7c08c9ca4d23b.css" integrity="sha256-NoGb6llgkNi0jPENmDE4KZYZeqfk/Ib3kvfAjJyk0js=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:8822/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:8822/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:8822/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:8822/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:8822/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" type="application/rss+xml" href="http://localhost:8822/categories/%E9%87%8F%E5%AD%90%E7%AE%97%E6%B3%95/index.xml">
+<link rel="alternate" hreflang="en" href="http://localhost:8822/categories/%E9%87%8F%E5%AD%90%E7%AE%97%E6%B3%95/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .list:not(.dark)::-webkit-scrollbar-track {
+                background: 0 0;
+            }
+
+            .list:not(.dark)::-webkit-scrollbar-thumb {
+                border-color: var(--theme);
+            }
+        }
+
+    </style>
+</noscript>
 </head>
-<body>
-    
-    <h1>量子计算博客</h1>
 
-  <nav>
-    <ul>
-    <li>
-      <a href="/">首页</a>
-    </li>
-    <li>
-      <a href="/posts/">文章</a>
-    </li>
-    <li>
-      <a href="/categories/">分类</a>
-    </li>
-    <li>
-      <a href="/about/">关于</a>
-    </li>
-    </ul>
-  </nav>
+<body class="list" id="top">
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.body.classList.add('dark');
+    } else if (localStorage.getItem("pref-theme") === "light") {
+        document.body.classList.remove('dark')
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.body.classList.add('dark');
+    }
 
+</script>
 
-    
-    
-    <main class="container-fluid">
-        <div class="row">
-            
-            
-            <div class="col-lg-3 col-md-4">
-                <aside class="sidebar">
-    
-    <div class="card mb-4">
-        <div class="card-body text-center">
-            <div class="avatar mb-3">
-                <i class="fas fa-user-circle fa-3x text-primary"></i>
+<header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="http://localhost:8822/" accesskey="h" title="量子计算博客 (Alt + H)">量子计算博客</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
             </div>
-            <h6 class="card-title">量子计算研究者</h6>
-            <p class="card-text small text-muted">专注于量子计算研究的技术博客</p>
-            <div class="d-flex justify-content-center gap-2">
-                
-                <a href="https://github.com/your-username" class="text-muted" target="_blank">
-                    <i class="fab fa-github"></i>
+        </div>
+        <ul id="menu">
+            <li>
+                <a href="http://localhost:8822/" title="首页">
+                    <span>首页</span>
                 </a>
-                
-                
-                <a href="mailto:your-email@example.com" class="text-muted">
-                    <i class="fas fa-envelope"></i>
+            </li>
+            <li>
+                <a href="http://localhost:8822/posts/" title="文章">
+                    <span>文章</span>
                 </a>
-                
-            </div>
-        </div>
-    </div>
-    
-    
-    <div class="card mb-4">
-        <div class="card-header">
-            <h6 class="mb-0"><i class="fas fa-folder me-2"></i>分类</h6>
-        </div>
-        <div class="card-body">
-            
-            <a href="/categories/%E9%87%8F%E5%AD%90%E7%AE%97%E6%B3%95" class="d-block text-decoration-none text-muted mb-2">
-                量子算法 <span class="badge bg-secondary float-end">1</span>
-            </a>
-            
-            <a href="/categories/%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97%E5%9F%BA%E7%A1%80" class="d-block text-decoration-none text-muted mb-2">
-                量子计算基础 <span class="badge bg-secondary float-end">1</span>
-            </a>
-            
-            <a href="/categories/%E9%87%8F%E5%AD%90%E9%94%99%E8%AF%AF%E7%BA%A0%E6%AD%A3" class="d-block text-decoration-none text-muted mb-2">
-                量子错误纠正 <span class="badge bg-secondary float-end">1</span>
-            </a>
-            
-        </div>
-    </div>
-    
-    
-    <div class="card mb-4">
-        <div class="card-header">
-            <h6 class="mb-0"><i class="fas fa-tags me-2"></i>标签</h6>
-        </div>
-        <div class="card-body">
-            
-            <a href="/tags/blue" class="badge bg-light text-dark text-decoration-none me-1 mb-1">
-                blue
-            </a>
-            
-            <a href="/tags/green" class="badge bg-light text-dark text-decoration-none me-1 mb-1">
-                green
-            </a>
-            
-            <a href="/tags/grover%E7%AE%97%E6%B3%95" class="badge bg-light text-dark text-decoration-none me-1 mb-1">
-                grover算法
-            </a>
-            
-            <a href="/tags/oracle" class="badge bg-light text-dark text-decoration-none me-1 mb-1">
-                oracle
-            </a>
-            
-            <a href="/tags/red" class="badge bg-light text-dark text-decoration-none me-1 mb-1">
-                red
-            </a>
-            
-            <a href="/tags/%E5%8F%A0%E5%8A%A0%E6%80%81" class="badge bg-light text-dark text-decoration-none me-1 mb-1">
-                叠加态
-            </a>
-            
-            <a href="/tags/%E7%A8%B3%E5%AE%9A%E5%AD%90%E7%A0%81" class="badge bg-light text-dark text-decoration-none me-1 mb-1">
-                稳定子码
-            </a>
-            
-            <a href="/tags/%E8%A1%A8%E9%9D%A2%E7%A0%81" class="badge bg-light text-dark text-decoration-none me-1 mb-1">
-                表面码
-            </a>
-            
-            <a href="/tags/%E9%80%80%E7%9B%B8%E5%B9%B2" class="badge bg-light text-dark text-decoration-none me-1 mb-1">
-                退相干
-            </a>
-            
-            <a href="/tags/%E9%87%8F%E5%AD%90%E6%90%9C%E7%B4%A2" class="badge bg-light text-dark text-decoration-none me-1 mb-1">
-                量子搜索
-            </a>
-            
-            <a href="/tags/%E9%87%8F%E5%AD%90%E6%AF%94%E7%89%B9" class="badge bg-light text-dark text-decoration-none me-1 mb-1">
-                量子比特
-            </a>
-            
-            <a href="/tags/%E9%87%8F%E5%AD%90%E7%AE%97%E6%B3%95" class="badge bg-light text-dark text-decoration-none me-1 mb-1">
-                量子算法
-            </a>
-            
-            <a href="/tags/%E9%87%8F%E5%AD%90%E7%BA%A0%E9%94%99" class="badge bg-light text-dark text-decoration-none me-1 mb-1">
-                量子纠错
-            </a>
-            
-            <a href="/tags/%E9%87%8F%E5%AD%90%E9%97%A8" class="badge bg-light text-dark text-decoration-none me-1 mb-1">
-                量子门
-            </a>
-            
-        </div>
-    </div>
-    
-    
-    <div class="card mb-4">
-        <div class="card-header">
-            <h6 class="mb-0"><i class="fas fa-clock me-2"></i>最新文章</h6>
-        </div>
-        <div class="card-body">
-            
-            <div class="mb-2">
-                <a href="/posts/quantum-error-correction/" class="text-decoration-none">
-                    <small class="text-muted">2024-01-25</small><br>
-                    <span class="small">量子错误纠正：保护量子信息的关键技术</span>
+            </li>
+            <li>
+                <a href="http://localhost:8822/categories/" title="分类">
+                    <span>分类</span>
                 </a>
-            </div>
-            
-            <div class="mb-2">
-                <a href="/posts/grovers-algorithm-explained/" class="text-decoration-none">
-                    <small class="text-muted">2024-01-20</small><br>
-                    <span class="small">Grover算法详解：量子搜索的奥秘</span>
+            </li>
+            <li>
+                <a href="http://localhost:8822/about/" title="关于">
+                    <span>关于</span>
                 </a>
-            </div>
-            
-            <div class="mb-2">
-                <a href="/posts/quantum-computing-introduction/" class="text-decoration-none">
-                    <small class="text-muted">2024-01-15</small><br>
-                    <span class="small">量子计算基础：从经典到量子</span>
-                </a>
-            </div>
-            
-            <div class="mb-2">
-                <a href="/posts/post-3/" class="text-decoration-none">
-                    <small class="text-muted">2023-03-15</small><br>
-                    <span class="small">Post 3</span>
-                </a>
-            </div>
-            
-            <div class="mb-2">
-                <a href="/posts/post-2/" class="text-decoration-none">
-                    <small class="text-muted">2023-02-15</small><br>
-                    <span class="small">Post 2</span>
-                </a>
-            </div>
-            
-        </div>
-    </div>
-    
-    
-    <div class="card mb-4">
-        <div class="card-header">
-            <h6 class="mb-0"><i class="fas fa-rss me-2"></i>订阅</h6>
-        </div>
-        <div class="card-body">
-            <p class="small text-muted mb-2">获取最新文章通知</p>
-            <form>
-                <div class="input-group input-group-sm">
-                    <input type="email" class="form-control" placeholder="邮箱地址">
-                    <button class="btn btn-primary" type="submit">
-                        <i class="fas fa-paper-plane"></i>
-                    </button>
-                </div>
-            </form>
-        </div>
-    </div>
-</aside> 
-            </div>
-            
-            
-            
-            <div class="col-lg-9 col-md-8">
-                
-  <h1>量子算法</h1>
-  
-  
-    <h2><a href="/posts/grovers-algorithm-explained/">Grover算法详解：量子搜索的奥秘</a></h2>
-  
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main"> 
+<header class="page-header"><div class="breadcrumbs"><a href="http://localhost:8822/">Home</a>&nbsp;»&nbsp;<a href="http://localhost:8822/categories/">Categories</a></div>
+  <h1>
+    量子算法
+    <a href="/categories/%E9%87%8F%E5%AD%90%E7%AE%97%E6%B3%95/index.xml" title="RSS" aria-label="RSS">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" height="23">
+        <path d="M4 11a9 9 0 0 1 9 9" />
+        <path d="M4 4a16 16 0 0 1 16 16" />
+        <circle cx="5" cy="19" r="1" />
+      </svg>
+    </a>
+  </h1>
+</header>
 
-            </div>
-        </div>
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Grover算法详解：量子搜索的奥秘
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Grover算法详解：量子搜索的奥秘 Grover算法是量子计算中最著名的算法之一，它可以在未排序的数据库中实现二次加速的搜索。本文将深入探讨Grover算法的工作原理、数学基础和实现细节。
+算法概述 Grover算法解决的问题是：在N个元素的未排序数据库中找到一个满足特定条件的元素。经典算法需要O(N)次查询，而Grover算法只需要O(√N)次查询。
+数学基础 问题描述 假设我们有一个函数f(x)，其中：
+f(x) = 1 如果x是我们要找的元素 f(x) = 0 否则 我们的目标是找到满足f(x) = 1的x。
+量子Oracle Grover算法使用量子Oracle来实现函数f(x)：
+$$U_f|x\rangle|y\rangle = |x\rangle|y \oplus f(x)\rangle$$
+其中⊕表示异或操作。
+算法步骤 1. 初始化 首先，我们将n个量子比特初始化为均匀叠加态：
+$$|\psi_0\rangle = \frac{1}{\sqrt{N}}\sum_{x=0}^{N-1}|x\rangle$$
+这可以通过对每个量子比特应用Hadamard门实现：
+1 2 3 4 5 6 7 8 9 10 11 12 import qiskit from qiskit import QuantumCircuit, QuantumRegister, ClassicalRegister def grover_initialization(n_qubits): &#34;&#34;&#34;初始化Grover算法的量子电路&#34;&#34;&#34; qc = QuantumCircuit(n_qubits) # 对所有量子比特应用Hadamard门 for i in range(n_qubits): qc.h(i) return qc 2. Oracle操作 Oracle操作标记目标状态，将目标状态的相位反转：
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2024-01-20 00:00:00 +0000 UTC'>January 20, 2024</span>&nbsp;·&nbsp;2 min&nbsp;·&nbsp;362 words&nbsp;·&nbsp;量子计算研究者</footer>
+  <a class="entry-link" aria-label="post link to Grover算法详解：量子搜索的奥秘" href="http://localhost:8822/posts/grovers-algorithm-explained/"></a>
+</article>
     </main>
     
-    
-    <p>Copyright 2025. All rights reserved.</p>
+<footer class="footer">
+        <span>&copy; 2025 <a href="http://localhost:8822/">量子计算博客</a></span> · 
 
-    
-    
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
-    
-    
-    
-    
-    <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2/dist/fuse.min.js"></script>
-    
-    
-    
-    <script src="/js/main.js"></script>
-    
-    
-    
-    <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            renderMathInElement(document.body, {
-                delimiters: [
-                    {left: "$$", right: "$$", display: true},
-                    {left: "$", right: "$", display: false}
-                ],
-                throwOnError: false
-            });
+    <span>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu')
+    if (menu) {
+        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
         });
-    </script>
-    
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        if (document.body.className.includes("dark")) {
+            document.body.classList.remove('dark');
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            document.body.classList.add('dark');
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
 </body>
-</html> 
+
+</html>

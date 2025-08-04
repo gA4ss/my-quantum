@@ -1,92 +1,38 @@
 ---
-title: "关于我们"
-date: 2024-01-01
-description: "了解量子计算博客的使命和愿景"
+title: "About"
+date: 2025-08-04
+description: "About My Quantum"
 draft: false
 ---
 
-# 关于量子计算博客
+# About My Quantum
 
-欢迎来到量子计算博客！我们致力于为量子计算爱好者和研究者提供高质量的技术内容和教育资源。
+Welcome to **My Quantum**, a technical blog dedicated to exploring the frontiers of quantum computing.
 
-## 我们的使命
+## Mission
 
-量子计算代表了计算技术的下一个前沿。我们的使命是：
+Our mission is to:
+- **Share Knowledge**: Transform complex quantum computing concepts into accessible content
+- **Foster Community**: Provide a platform for quantum computing enthusiasts and researchers
+- **Track Progress**: Report on the latest developments in quantum computing
 
-- **知识传播**：将复杂的量子计算概念转化为易于理解的内容
-- **技术交流**：为量子计算研究者提供交流平台
-- **教育普及**：帮助更多人了解量子计算的潜力和应用
-- **前沿追踪**：及时报道量子计算领域的最新进展
+## Content
 
-## 我们的内容
+We cover:
+- **Quantum Computing Fundamentals**: From classical bits to quantum bits
+- **Quantum Algorithms**: Grover's, Shor's, and other key algorithms
+- **Quantum Error Correction**: Surface codes and fault-tolerant computing
+- **Practical Implementation**: Qiskit, Cirq, and quantum programming
 
-### 技术文章
-- 量子计算基础理论
-- 量子算法详解
-- 量子错误纠正技术
-- 量子硬件发展
+## Contact
 
-### 实践教程
-- 量子编程入门
-- 量子电路设计
-- 量子模拟实验
-- 开源工具使用
+- **Email**: weya1182@colorado.edu
+- **GitHub**: [gA4ss](https://github.com/gA4ss)
 
-### 行业动态
-- 最新研究进展
-- 公司技术突破
-- 政策法规解读
-- 投资趋势分析
+## License
 
-## 我们的团队
-
-我们是一群对量子计算充满热情的学者和工程师：
-
-### 研究方向
-- 量子算法设计与优化
-- 量子错误纠正
-- 量子机器学习
-- 量子密码学
-
-### 技术栈
-- Qiskit, Cirq, PennyLane
-- Python, Julia, C++
-- 量子电路设计
-- 量子模拟器开发
-
-## 联系我们
-
-我们欢迎各种形式的合作和交流：
-
-- **投稿**：如果您有优秀的量子计算相关内容，欢迎投稿
-- **合作**：如果您是量子计算相关机构，我们期待合作
-- **反馈**：如果您对内容有任何建议，请随时联系我们
-
-### 联系方式
-- 邮箱：contact@quantum-blog.com
-- GitHub：[量子计算博客](https://github.com/quantum-blog)
-- Twitter：[@quantum_blog](https://twitter.com/quantum_blog)
-
-## 支持我们
-
-如果您觉得我们的内容有价值，可以通过以下方式支持我们：
-
-- **分享**：将文章分享给更多对量子计算感兴趣的人
-- **订阅**：订阅我们的邮件列表，获取最新内容
-- **反馈**：在评论区分享您的想法和建议
-
-## 版权声明
-
-本博客的所有内容均采用 [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) 授权。
-
-您可以自由地：
-- 分享：在任何媒介上复制和分发材料
-- 改编：重混、转换和基于材料创作
-
-只要您遵守以下条件：
-- 署名：您必须给出适当的署名，提供指向本许可证的链接，同时标明是否作出了修改
-- 不得增加法律限制：您不得添加法律条款或技术措施来限制他人进行本许可证允许的任何操作
+All content is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
 
 ---
 
-*感谢您对量子计算博客的关注和支持！让我们一起探索量子计算的无限可能。* 
+*Thank you for visiting My Quantum. Let's explore the quantum frontier together.* 
