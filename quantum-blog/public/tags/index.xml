@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tags - 量子计算博客</title>
+    <link>http://localhost:9766/tags/</link>
+    <description></description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Thu, 25 Jan 2024 00:00:00 +0000</lastBuildDate>
+    
+    <atom:link href="http://localhost:9766/tags/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>稳定子码</title>
+      <link>http://localhost:9766/tags/%E7%A8%B3%E5%AE%9A%E5%AD%90%E7%A0%81/</link>
+      <pubDate>Thu, 25 Jan 2024 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:9766/tags/%E7%A8%B3%E5%AE%9A%E5%AD%90%E7%A0%81/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>表面码</title>
+      <link>http://localhost:9766/tags/%E8%A1%A8%E9%9D%A2%E7%A0%81/</link>
+      <pubDate>Thu, 25 Jan 2024 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:9766/tags/%E8%A1%A8%E9%9D%A2%E7%A0%81/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>退相干</title>
+      <link>http://localhost:9766/tags/%E9%80%80%E7%9B%B8%E5%B9%B2/</link>
+      <pubDate>Thu, 25 Jan 2024 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:9766/tags/%E9%80%80%E7%9B%B8%E5%B9%B2/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>量子纠错</title>
+      <link>http://localhost:9766/tags/%E9%87%8F%E5%AD%90%E7%BA%A0%E9%94%99/</link>
+      <pubDate>Thu, 25 Jan 2024 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:9766/tags/%E9%87%8F%E5%AD%90%E7%BA%A0%E9%94%99/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Grover算法</title>
+      <link>http://localhost:9766/tags/grover%E7%AE%97%E6%B3%95/</link>
+      <pubDate>Sat, 20 Jan 2024 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:9766/tags/grover%E7%AE%97%E6%B3%95/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Oracle</title>
+      <link>http://localhost:9766/tags/oracle/</link>
+      <pubDate>Sat, 20 Jan 2024 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:9766/tags/oracle/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>量子搜索</title>
+      <link>http://localhost:9766/tags/%E9%87%8F%E5%AD%90%E6%90%9C%E7%B4%A2/</link>
+      <pubDate>Sat, 20 Jan 2024 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:9766/tags/%E9%87%8F%E5%AD%90%E6%90%9C%E7%B4%A2/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>量子门</title>
+      <link>http://localhost:9766/tags/%E9%87%8F%E5%AD%90%E9%97%A8/</link>
+      <pubDate>Sat, 20 Jan 2024 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:9766/tags/%E9%87%8F%E5%AD%90%E9%97%A8/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>叠加态</title>
+      <link>http://localhost:9766/tags/%E5%8F%A0%E5%8A%A0%E6%80%81/</link>
+      <pubDate>Mon, 15 Jan 2024 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:9766/tags/%E5%8F%A0%E5%8A%A0%E6%80%81/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>量子比特</title>
+      <link>http://localhost:9766/tags/%E9%87%8F%E5%AD%90%E6%AF%94%E7%89%B9/</link>
+      <pubDate>Mon, 15 Jan 2024 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:9766/tags/%E9%87%8F%E5%AD%90%E6%AF%94%E7%89%B9/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>量子算法</title>
+      <link>http://localhost:9766/tags/%E9%87%8F%E5%AD%90%E7%AE%97%E6%B3%95/</link>
+      <pubDate>Mon, 15 Jan 2024 00:00:00 +0000</pubDate>
+      
+      <guid>http://localhost:9766/tags/%E9%87%8F%E5%AD%90%E7%AE%97%E6%B3%95/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Blue</title>
+      <link>http://localhost:9766/tags/blue/</link>
+      <pubDate>Wed, 15 Mar 2023 11:00:00 -0700</pubDate>
+      
+      <guid>http://localhost:9766/tags/blue/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Green</title>
+      <link>http://localhost:9766/tags/green/</link>
+      <pubDate>Wed, 15 Mar 2023 11:00:00 -0700</pubDate>
+      
+      <guid>http://localhost:9766/tags/green/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Red</title>
+      <link>http://localhost:9766/tags/red/</link>
+      <pubDate>Wed, 15 Mar 2023 11:00:00 -0700</pubDate>
+      
+      <guid>http://localhost:9766/tags/red/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss> 

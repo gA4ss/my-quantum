@@ -1,0 +1,69 @@
+<header class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+        <!-- 品牌标志 -->
+        <a class="navbar-brand" href="{{ .Site.BaseURL }}">
+            <i class="fas fa-atom me-2"></i>
+            {{ .Site.Title }}
+        </a>
+        
+        <!-- 移动端折叠按钮 -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <!-- 导航菜单 -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+                {{ range .Site.Menus.main }}
+                <li class="nav-item">
+                    <a class="nav-link {{ if eq .URL $.RelPermalink }}active{{ end }}" href="{{ .URL }}">
+                        {{ .Name }}
+                    </a>
+                </li>
+                {{ end }}
+            </ul>
+            
+            <!-- 搜索框 -->
+            {{ if .Site.Params.search }}
+            <form class="d-flex me-3" role="search">
+                <input class="form-control me-2" type="search" placeholder="搜索文章..." id="searchInput">
+                <button class="btn btn-outline-light" type="button" id="searchBtn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </form>
+            {{ end }}
+            
+            <!-- 社交链接 -->
+            <ul class="navbar-nav">
+                {{ if .Site.Params.social.github }}
+                <li class="nav-item">
+                    <a class="nav-link" href="{{ .Site.Params.social.github }}" target="_blank">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </li>
+                {{ end }}
+                {{ if .Site.Params.social.twitter }}
+                <li class="nav-item">
+                    <a class="nav-link" href="{{ .Site.Params.social.twitter }}" target="_blank">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </li>
+                {{ end }}
+                {{ if .Site.Params.social.linkedin }}
+                <li class="nav-item">
+                    <a class="nav-link" href="{{ .Site.Params.social.linkedin }}" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </li>
+                {{ end }}
+                {{ if .Site.Params.social.email }}
+                <li class="nav-item">
+                    <a class="nav-link" href="mailto:{{ .Site.Params.social.email }}">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </li>
+                {{ end }}
+            </ul>
+        </div>
+    </div>
+</header> 

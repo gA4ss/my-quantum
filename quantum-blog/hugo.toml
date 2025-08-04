@@ -1,0 +1,81 @@
+baseURL = 'https://quantum-blog.netlify.app/'
+languageCode = 'zh-cn'
+title = '量子计算博客'
+theme = 'quantum-theme'
+
+[params]
+  description = "专注于量子计算研究的技术博客"
+  author = "量子计算研究者"
+  github = "https://github.com/your-username"
+  email = "your-email@example.com"
+  
+  # 数学公式支持
+  math = true
+  katex = true
+  
+  # 代码高亮
+  highlight = true
+  highlightStyle = "github"
+  
+  # 搜索功能
+  search = true
+  
+  # 评论系统
+  comments = true
+  disqusShortname = "your-disqus-shortname"
+  
+  # 社交链接
+  [params.social]
+    github = "https://github.com/your-username"
+    twitter = "https://twitter.com/your-username"
+    linkedin = "https://linkedin.com/in/your-username"
+    email = "your-email@example.com"
+
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "首页"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    identifier = "posts"
+    name = "文章"
+    url = "/posts/"
+    weight = 2
+  [[menu.main]]
+    identifier = "categories"
+    name = "分类"
+    url = "/categories/"
+    weight = 3
+  [[menu.main]]
+    identifier = "about"
+    name = "关于"
+    url = "/about/"
+    weight = 4
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    noClasses = false
+    style = "github"
+    lineNos = true
+    lineNumbersInTable = true
+    tabWidth = 4
+    wrapLongLines = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[outputFormats]
+  [outputFormats.JSON]
+    mediaType = "application/json"
+    baseName = "index"
+    isPlainText = true
+    notAlternative = true
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+  series = "series"
