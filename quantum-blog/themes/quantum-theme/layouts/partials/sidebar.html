@@ -1,0 +1,87 @@
+<aside class="sidebar">
+    <!-- 作者信息 -->
+    <div class="card mb-4">
+        <div class="card-body text-center">
+            <div class="avatar mb-3">
+                <i class="fas fa-user-circle fa-3x text-primary"></i>
+            </div>
+            <h6 class="card-title">{{ .Site.Params.author }}</h6>
+            <p class="card-text small text-muted">{{ .Site.Params.description }}</p>
+            <div class="d-flex justify-content-center gap-2">
+                {{ if .Site.Params.social.github }}
+                <a href="{{ .Site.Params.social.github }}" class="text-muted" target="_blank">
+                    <i class="fab fa-github"></i>
+                </a>
+                {{ end }}
+                {{ if .Site.Params.social.email }}
+                <a href="mailto:{{ .Site.Params.social.email }}" class="text-muted">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                {{ end }}
+            </div>
+        </div>
+    </div>
+    
+    <!-- 分类 -->
+    <div class="card mb-4">
+        <div class="card-header">
+            <h6 class="mb-0"><i class="fas fa-folder me-2"></i>分类</h6>
+        </div>
+        <div class="card-body">
+            {{ range $name, $taxonomy := .Site.Taxonomies.categories }}
+            <a href="{{ "/categories/" | relLangURL }}{{ $name | urlize }}" class="d-block text-decoration-none text-muted mb-2">
+                {{ $name }} <span class="badge bg-secondary float-end">{{ $taxonomy.Count }}</span>
+            </a>
+            {{ end }}
+        </div>
+    </div>
+    
+    <!-- 标签云 -->
+    <div class="card mb-4">
+        <div class="card-header">
+            <h6 class="mb-0"><i class="fas fa-tags me-2"></i>标签</h6>
+        </div>
+        <div class="card-body">
+            {{ range $name, $taxonomy := .Site.Taxonomies.tags }}
+            <a href="{{ "/tags/" | relLangURL }}{{ $name | urlize }}" class="badge bg-light text-dark text-decoration-none me-1 mb-1">
+                {{ $name }}
+            </a>
+            {{ end }}
+        </div>
+    </div>
+    
+    <!-- 最新文章 -->
+    <div class="card mb-4">
+        <div class="card-header">
+            <h6 class="mb-0"><i class="fas fa-clock me-2"></i>最新文章</h6>
+        </div>
+        <div class="card-body">
+            {{ range first 5 (where .Site.RegularPages "Type" "posts") }}
+            <div class="mb-2">
+                <a href="{{ .RelPermalink }}" class="text-decoration-none">
+                    <small class="text-muted">{{ .Date.Format "2006-01-02" }}</small><br>
+                    <span class="small">{{ .Title }}</span>
+                </a>
+            </div>
+            {{ end }}
+        </div>
+    </div>
+    
+    <!-- 订阅 -->
+    <div class="card mb-4">
+        <div class="card-header">
+            <h6 class="mb-0"><i class="fas fa-rss me-2"></i>订阅</h6>
+        </div>
+        <div class="card-body">
+            <p class="small text-muted mb-2">获取最新文章通知</p>
+            <form>
+                <div class="input-group input-group-sm">
+                    <input type="email" class="form-control" placeholder="邮箱地址">
+                    <button class="btn btn-primary" type="submit">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</aside> 

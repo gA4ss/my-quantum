@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.LanguageCode | default "zh-cn" }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} - {{ .Site.Title }}{{ end }}</title>
+    <meta name="description" content="{{ if .IsHome }}{{ .Site.Params.description }}{{ else }}{{ .Description }}{{ end }}">
+    
+    <!-- 样式文件 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="{{ "css/style.css" | relURL }}" rel="stylesheet">
+    
+    <!-- KaTeX 数学公式支持 -->
+    {{ if .Site.Params.katex }}
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.0/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.0/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.0/dist/contrib/auto-render.min.js"></script>
+    {{ end }}
+    
+    <!-- 代码高亮 -->
+    {{ if .Site.Params.highlight }}
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+    {{ end }}
+    
+    <!-- 结构化数据 -->
+    {{ partial "structured-data.html" . }}
+</head>
+<body>
+    <!-- 导航栏 -->
+    {{ partial "header.html" . }}
+    
+    <!-- 主要内容 -->
+    <main class="container-fluid">
+        <div class="row">
+            <!-- 侧边栏 -->
+            {{ if not .IsHome }}
+            <div class="col-lg-3 col-md-4">
+                {{ partial "sidebar.html" . }}
+            </div>
+            {{ end }}
+            
+            <!-- 主内容区 -->
+            <div class="col-lg-{{ if .IsHome }}12{{ else }}9{{ end }} col-md-{{ if .IsHome }}12{{ else }}8{{ end }}">
+                {{ block "main" . }}{{ end }}
+            </div>
+        </div>
+    </main>
+    
+    <!-- 页脚 -->
+    {{ partial "footer.html" . }}
+    
+    <!-- JavaScript 文件 -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    {{ if .Site.Params.highlight }}
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    {{ end }}
+    
+    <!-- 搜索功能 -->
+    {{ if .Site.Params.search }}
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2/dist/fuse.min.js"></script>
+    {{ end }}
+    
+    <!-- 自定义脚本 -->
+    <script src="{{ "js/main.js" | relURL }}"></script>
+    
+    <!-- KaTeX 自动渲染 -->
+    {{ if .Site.Params.katex }}
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            renderMathInElement(document.body, {
+                delimiters: [
+                    {left: "$$", right: "$$", display: true},
+                    {left: "$", right: "$", display: false}
+                ],
+                throwOnError: false
+            });
+        });
+    </script>
+    {{ end }}
+</body>
+</html> 

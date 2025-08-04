@@ -1,0 +1,55 @@
+<footer class="bg-dark text-light py-4 mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6">
+                <h5><i class="fas fa-atom me-2"></i>{{ .Site.Title }}</h5>
+                <p class="text-muted">{{ .Site.Params.description }}</p>
+                <p class="small text-muted">
+                    &copy; {{ now.Year }} {{ .Site.Params.author }}. 保留所有权利。
+                </p>
+            </div>
+            <div class="col-md-3">
+                <h6>快速链接</h6>
+                <ul class="list-unstyled">
+                    {{ range .Site.Menus.main }}
+                    <li><a href="{{ .URL }}" class="text-muted text-decoration-none">{{ .Name }}</a></li>
+                    {{ end }}
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h6>关注我们</h6>
+                <div class="d-flex gap-2">
+                    {{ if .Site.Params.social.github }}
+                    <a href="{{ .Site.Params.social.github }}" class="text-muted" target="_blank">
+                        <i class="fab fa-github fa-lg"></i>
+                    </a>
+                    {{ end }}
+                    {{ if .Site.Params.social.twitter }}
+                    <a href="{{ .Site.Params.social.twitter }}" class="text-muted" target="_blank">
+                        <i class="fab fa-twitter fa-lg"></i>
+                    </a>
+                    {{ end }}
+                    {{ if .Site.Params.social.linkedin }}
+                    <a href="{{ .Site.Params.social.linkedin }}" class="text-muted" target="_blank">
+                        <i class="fab fa-linkedin fa-lg"></i>
+                    </a>
+                    {{ end }}
+                    {{ if .Site.Params.social.email }}
+                    <a href="mailto:{{ .Site.Params.social.email }}" class="text-muted">
+                        <i class="fas fa-envelope fa-lg"></i>
+                    </a>
+                    {{ end }}
+                </div>
+            </div>
+        </div>
+        <hr class="my-3">
+        <div class="row">
+            <div class="col-12 text-center">
+                <p class="small text-muted mb-0">
+                    由 <a href="https://gohugo.io" class="text-muted">Hugo</a> 强力驱动 | 
+                    主题：量子计算专用
+                </p>
+            </div>
+        </div>
+    </div>
+</footer> 
