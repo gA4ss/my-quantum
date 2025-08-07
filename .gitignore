@@ -1,0 +1,660 @@
+# Hugo 默认输出目录
+public/
+resources/
+.hugo_build.lock
+
+# Hugo 缓存目录
+.cache/
+
+# 操作系统生成的文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.temp
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# Node.js (如果使用)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python (如果使用)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Rust (如果使用)
+target/
+Cargo.lock
+
+# 备份文件
+*.bak
+*.backup
+
+# 压缩文件
+*.zip
+*.tar.gz
+*.rar
+
+# 媒体文件（可选，根据需要取消注释）
+# *.mp4
+# *.avi
+# *.mov
+# *.wmv
+
+# 大型二进制文件
+*.pdf
+*.psd
+*.ai
+
+# 本地配置文件
+config.local.toml
+config.local.yaml
+config.local.yml
+config.local.json
+
+# 部署相关
+.netlify/
+.vercel/
+
+# 测试覆盖率报告
+coverage/
+*.lcov
+
+# 性能分析文件
+*.prof
+
+# Hugo 模块缓存
+.hugo_cache/
+
+# 本地开发服务器端口文件
+.hugo_server_port
+
+# 自动生成的文件
+*.generated.*
+
+# 敏感信息文件
+secrets.toml
+secrets.yaml
+secrets.yml
+secrets.json
+
+# 本地开发环境文件
+.local/
+local/
+
+# 构建产物
+dist/
+build/
+out/
+
+# 包管理器锁文件（如果使用）
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# 代码质量工具
+.eslintcache
+.stylelintcache
+
+# 临时构建文件
+.hugo_build.lock
+.hugo_build.lock.tmp
+
+# 本地主题开发
+themes/*/node_modules/
+themes/*/package-lock.json
+themes/*/yarn.lock
+
+# 自定义输出格式
+*.webmanifest
+*.xml
+*.json
+
+# 搜索引擎优化文件
+robots.txt
+sitemap.xml
+
+# 安全相关
+*.pem
+*.key
+*.crt
+*.csr
+
+# 数据库文件（如果使用）
+*.db
+*.sqlite
+*.sqlite3
+
+# 本地化文件
+i18n/*.backup
+i18n/*.bak
+
+# 内容备份
+content/*.backup
+content/*.bak
+
+# 静态文件备份
+static/*.backup
+static/*.bak
+
+# 布局文件备份
+layouts/*.backup
+layouts/*.bak
+
+# 数据文件备份
+data/*.backup
+data/*.bak
+
+# 资源文件备份
+assets/*.backup
+assets/*.bak
+
+# Hugo 主题子模块（如果使用）
+themes/*/.git/
+
+# 本地开发工具
+.hugo_dev/
+.hugo_debug/
+
+# 性能监控文件
+.hugo_perf/
+.hugo_metrics/
+
+# 错误日志
+hugo_error.log
+hugo_debug.log
+
+# 本地化测试文件
+test_localization/
+test_i18n/
+
+# 自动化脚本生成的文件
+auto_generated/
+generated_content/
+
+# 本地开发服务器状态
+.hugo_server_state
+
+# 构建时间戳文件
+build_timestamp.txt
+deploy_timestamp.txt
+
+# 本地开发环境变量
+.env.development
+.env.local.development
+
+# 测试环境文件
+test/
+tests/
+testing/
+
+# 文档生成文件
+docs/_build/
+docs/.doctrees/
+
+# 本地化测试
+i18n_test/
+localization_test/
+
+# 内容验证文件
+content_validation.log
+content_check.log
+
+# 构建验证文件
+build_validation.log
+build_check.log
+
+# 部署验证文件
+deploy_validation.log
+deploy_check.log
+
+# 性能测试文件
+performance_test.log
+perf_test.log
+
+# 安全扫描文件
+security_scan.log
+vuln_scan.log
+
+# 代码质量检查文件
+code_quality.log
+lint_check.log
+
+# 自动化部署文件
+deploy_auto/
+auto_deploy/
+
+# 本地开发工具配置
+.dev_tools/
+local_dev/
+
+# 备份和恢复文件
+backup/
+restore/
+recovery/
+
+# 临时测试文件
+test_temp/
+temp_test/
+
+# 本地化测试结果
+i18n_results/
+localization_results/
+
+# 构建测试结果
+build_results/
+test_results/
+
+# 部署测试结果
+deploy_results/
+deployment_results/
+
+# 性能测试结果
+perf_results/
+performance_results/
+
+# 安全测试结果
+security_results/
+vuln_results/
+
+# 代码质量测试结果
+quality_results/
+lint_results/
+
+# 自动化测试结果
+auto_results/
+automation_results/
+
+# 本地开发测试结果
+local_results/
+dev_results/
+
+# 临时构建目录
+temp_build/
+build_temp/
+
+# 临时部署目录
+temp_deploy/
+deploy_temp/
+
+# 临时测试目录
+temp_test/
+test_temp/
+
+# 临时文档目录
+temp_docs/
+docs_temp/
+
+# 临时资源目录
+temp_assets/
+assets_temp/
+
+# 临时内容目录
+temp_content/
+content_temp/
+
+# 临时布局目录
+temp_layouts/
+layouts_temp/
+
+# 临时数据目录
+temp_data/
+data_temp/
+
+# 临时静态文件目录
+temp_static/
+static_temp/
+
+# 临时主题目录
+temp_themes/
+themes_temp/
+
+# 临时配置目录
+temp_config/
+config_temp/
+
+# 临时模块目录
+temp_modules/
+modules_temp/
+
+# 临时缓存目录
+temp_cache/
+cache_temp/
+
+# 临时日志目录
+temp_logs/
+logs_temp/
+
+# 临时备份目录
+temp_backup/
+backup_temp/
+
+# 临时恢复目录
+temp_restore/
+restore_temp/
+
+# 临时验证目录
+temp_validation/
+validation_temp/
+
+# 临时检查目录
+temp_check/
+check_temp/
+
+# 临时扫描目录
+temp_scan/
+scan_temp/
+
+# 临时监控目录
+temp_monitor/
+monitor_temp/
+
+# 临时分析目录
+temp_analysis/
+analysis_temp/
+
+# 临时报告目录
+temp_reports/
+reports_temp/
+
+# 临时统计目录
+temp_stats/
+stats_temp/
+
+# 临时指标目录
+temp_metrics/
+metrics_temp/
+
+# 临时仪表板目录
+temp_dashboard/
+dashboard_temp/
+
+# 临时面板目录
+temp_panel/
+panel_temp/
+
+# 临时控制台目录
+temp_console/
+console_temp/
+
+# 临时终端目录
+temp_terminal/
+terminal_temp/
+
+# 临时命令行目录
+temp_cli/
+cli_temp/
+
+# 临时API目录
+temp_api/
+api_temp/
+
+# 临时服务目录
+temp_service/
+service_temp/
+
+# 临时应用目录
+temp_app/
+app_temp/
+
+# 临时网站目录
+temp_site/
+site_temp/
+
+# 临时项目目录
+temp_project/
+project_temp/
+
+# 临时工作目录
+temp_work/
+work_temp/
+
+# 临时开发目录
+temp_dev/
+dev_temp/
+
+# 临时生产目录
+temp_prod/
+prod_temp/
+
+# 临时测试目录
+temp_testing/
+testing_temp/
+
+# 临时调试目录
+temp_debug/
+debug_temp/
+
+# 临时优化目录
+temp_optimize/
+optimize_temp/
+
+# 临时压缩目录
+temp_compress/
+compress_temp/
+
+# 临时解压目录
+temp_extract/
+extract_temp/
+
+# 临时打包目录
+temp_package/
+package_temp/
+
+# 临时解包目录
+temp_unpackage/
+unpackage_temp/
+
+# 临时安装目录
+temp_install/
+install_temp/
+
+# 临时卸载目录
+temp_uninstall/
+uninstall_temp/
+
+# 临时更新目录
+temp_update/
+update_temp/
+
+# 临时升级目录
+temp_upgrade/
+upgrade_temp/
+
+# 临时降级目录
+temp_downgrade/
+downgrade_temp/
+
+# 临时回滚目录
+temp_rollback/
+rollback_temp/
+
+# 临时迁移目录
+temp_migrate/
+migrate_temp/
+
+# 临时同步目录
+temp_sync/
+sync_temp/
+
+# 临时备份目录
+temp_backup_old/
+backup_old_temp/
+
+# 临时恢复目录
+temp_restore_old/
+restore_old_temp/
+
+# 临时验证目录
+temp_validation_old/
+validation_old_temp/
+
+# 临时检查目录
+temp_check_old/
+check_old_temp/
+
+# 临时扫描目录
+temp_scan_old/
+scan_old_temp/
+
+# 临时监控目录
+temp_monitor_old/
+monitor_old_temp/
+
+# 临时分析目录
+temp_analysis_old/
+analysis_old_temp/
+
+# 临时报告目录
+temp_reports_old/
+reports_old_temp/
+
+# 临时统计目录
+temp_stats_old/
+stats_old_temp/
+
+# 临时指标目录
+temp_metrics_old/
+metrics_old_temp/
+
+# 临时仪表板目录
+temp_dashboard_old/
+dashboard_old_temp/
+
+# 临时面板目录
+temp_panel_old/
+panel_old_temp/
+
+# 临时控制台目录
+temp_console_old/
+console_old_temp/
+
+# 临时终端目录
+temp_terminal_old/
+terminal_old_temp/
+
+# 临时命令行目录
+temp_cli_old/
+cli_old_temp/
+
+# 临时API目录
+temp_api_old/
+api_old_temp/
+
+# 临时服务目录
+temp_service_old/
+service_old_temp/
+
+# 临时应用目录
+temp_app_old/
+app_old_temp/
+
+# 临时网站目录
+temp_site_old/
+site_old_temp/
+
+# 临时项目目录
+temp_project_old/
+project_old_temp/
+
+# 临时工作目录
+temp_work_old/
+work_old_temp/
+
+# 临时开发目录
+temp_dev_old/
+dev_old_temp/
+
+# 临时生产目录
+temp_prod_old/
+prod_old_temp/
+
+# 临时测试目录
+temp_testing_old/
+testing_old_temp/
+
+# 临时调试目录
+temp_debug_old/
+debug_old_temp/
+
+# 临时优化目录
+temp_optimize_old/
+optimize_old_temp/
+
+# 临时压缩目录
+temp_compress_old/
+compress_old_temp/
+
+# 临时解压目录
+temp_extract_old/
+extract_old_temp/
+
+# 临时打包目录
+temp_package_old/
+package_old_temp/
+
+# 临时解包目录
+temp_unpackage_old/
+unpackage_old_temp/
+
+# 临时安装目录
+temp_install_old/
+install_old_temp/
+
+# 临时卸载目录
+temp_uninstall_old/
+uninstall_old_temp/
+
+# 临时更新目录
+temp_update_old/
+update_old_temp/
+
+# 临时升级目录
+temp_upgrade_old/
+upgrade_old_temp/
+
+# 临时降级目录
+temp_downgrade_old/
+downgrade_old_temp/
+
+# 临时回滚目录
+temp_rollback_old/
+rollback_old_temp/
+
+# 临时迁移目录
+temp_migrate_old/
+migrate_old_temp/
+
+# 临时同步目录
+temp_sync_old/
+sync_old_temp/

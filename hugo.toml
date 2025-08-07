@@ -1,0 +1,226 @@
+baseURL = 'https://my-quantum.netlify.app/'
+languageCode = 'en-us'
+title = 'My Quantum'
+theme = 'PaperMod'
+
+# 多语言配置
+[languages]
+  [languages.en]
+    languageName = "English"
+    weight = 1
+    title = "My Quantum"
+    contentDir = "content/en"
+    [languages.en.params]
+      description = "My Quantum - Exploring the frontiers of quantum computing"
+      author = "gA4ss"
+      
+      # PaperMod主题配置
+      ShowReadingTime = true
+      ShowShareButtons = true
+      ShowPostNavLinks = true
+      ShowBreadCrumbs = true
+      ShowCodeCopyButtons = true
+      ShowWordCount = true
+      ShowRssButtonInSectionTermList = true
+      UseHugoToc = true
+      
+      # 数学公式支持
+      math = true
+      katex = true
+      
+      # 代码高亮
+      highlight = true
+      highlightStyle = "github"
+      
+      # 搜索功能
+      search = true
+      
+      # 评论系统
+      comments = true
+      disqusShortname = "gA4ss"
+      
+      # 社交链接
+      [languages.en.params.social]
+        github = "https://github.com/gA4ss"
+        email = "weya1182@colorado.edu"
+
+    [languages.en.menu]
+      [[languages.en.menu.main]]
+        identifier = "home"
+        name = "Home"
+        url = "/"
+        weight = 1
+      [[languages.en.menu.main]]
+        identifier = "posts"
+        name = "Posts"
+        url = "/posts/"
+        weight = 2
+      [[languages.en.menu.main]]
+        identifier = "categories"
+        name = "Categories"
+        url = "/categories/"
+        weight = 3
+      [[languages.en.menu.main]]
+        identifier = "myquat"
+        name = "MyQuat"
+        url = "/myquat/"
+        weight = 4
+      [[languages.en.menu.main]]
+        identifier = "about"
+        name = "About"
+        url = "/about/"
+        weight = 5
+
+  [languages.zh]
+    languageName = "中文"
+    weight = 2
+    title = "我的量子"
+    contentDir = "content/zh"
+    [languages.zh.params]
+      description = "我的量子 - 探索量子计算的前沿"
+      author = "gA4ss"
+      
+      # PaperMod主题配置
+      ShowReadingTime = true
+      ShowShareButtons = true
+      ShowPostNavLinks = true
+      ShowBreadCrumbs = true
+      ShowCodeCopyButtons = true
+      ShowWordCount = true
+      ShowRssButtonInSectionTermList = true
+      UseHugoToc = true
+      
+      # 数学公式支持
+      math = true
+      katex = true
+      
+      # 代码高亮
+      highlight = true
+      highlightStyle = "github"
+      
+      # 搜索功能
+      search = true
+      
+      # 评论系统
+      comments = true
+      disqusShortname = "gA4ss"
+      
+      # 社交链接
+      [languages.zh.params.social]
+        github = "https://github.com/gA4ss"
+        email = "weya1182@colorado.edu"
+
+    [languages.zh.menu]
+      [[languages.zh.menu.main]]
+        identifier = "home"
+        name = "首页"
+        url = "/"
+        weight = 1
+      [[languages.zh.menu.main]]
+        identifier = "posts"
+        name = "文章"
+        url = "/zh/posts/"
+        weight = 2
+      [[languages.zh.menu.main]]
+        identifier = "categories"
+        name = "分类"
+        url = "/zh/categories/"
+        weight = 3
+      [[languages.zh.menu.main]]
+        identifier = "myquat"
+        name = "MyQuat"
+        url = "/zh/myquat/"
+        weight = 4
+      [[languages.zh.menu.main]]
+        identifier = "about"
+        name = "关于"
+        url = "/zh/about/"
+        weight = 5
+
+[params]
+  description = "My Quantum - Exploring the frontiers of quantum computing"
+  author = "gA4ss"
+  
+  # PaperMod主题配置
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = true
+  ShowRssButtonInSectionTermList = true
+  UseHugoToc = true
+  
+  # 数学公式支持
+  math = true
+  katex = true
+  
+  # 代码高亮
+  highlight = true
+  highlightStyle = "github"
+  
+  # 搜索功能
+  search = true
+  
+  # 评论系统
+  comments = true
+  disqusShortname = "gA4ss"
+  
+  # 社交链接
+  [params.social]
+    github = "https://github.com/gA4ss"
+    email = "weya1182@colorado.edu"
+
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "Home"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    identifier = "posts"
+    name = "Posts"
+    url = "/posts/"
+    weight = 2
+  [[menu.main]]
+    identifier = "categories"
+    name = "Categories"
+    url = "/categories/"
+    weight = 3
+  [[menu.main]]
+    identifier = "myquat"
+    name = "MyQuat"
+    url = "/myquat/"
+    weight = 4
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 5
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    noClasses = false
+    style = "github"
+    lineNos = true
+    lineNumbersInTable = true
+    tabWidth = 4
+    wrapLongLines = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[outputFormats]
+  [outputFormats.JSON]
+    mediaType = "application/json"
+    baseName = "index"
+    isPlainText = true
+    notAlternative = true
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+  series = "series"

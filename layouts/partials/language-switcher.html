@@ -1,0 +1,160 @@
+{{ if hugo.IsMultilingual }}
+<div class="language-switcher">
+  <div class="language-buttons">
+    {{ range .Site.Languages }}
+      {{ $isCurrentLang := eq . $.Site.Language }}
+      {{ $targetURL := "" }}
+      {{ if eq .Lang "en" }}
+        {{ $targetURL = "/" }}
+      {{ else if eq .Lang "zh" }}
+        {{ $targetURL = "/zh/" }}
+      {{ end }}
+      <a href="{{ $targetURL }}" class="lang-btn {{ if $isCurrentLang }}active{{ end }}" data-lang="{{ .Lang }}">
+        {{ if eq .Lang "en" }}English{{ else if eq .Lang "zh" }}中文{{ else }}{{ .Lang }}{{ end }}
+      </a>
+    {{ end }}
+  </div>
+</div>
+
+<script>
+// 浏览器语言自动检测
+function detectBrowserLanguage() {
+  const browserLang = navigator.language || navigator.userLanguage;
+  const supportedLangs = ['en', 'zh'];
+  const detectedLang = browserLang.split('-')[0];
+  
+  // 如果检测到的语言在支持列表中，且当前不是该语言，则自动切换
+  if (supportedLangs.includes(detectedLang)) {
+    const currentLang = '{{ .Site.Language.Lang }}';
+    if (detectedLang !== currentLang) {
+      // 获取对应语言的URL
+      const langUrls = {
+        'en': '{{ .Site.BaseURL }}',
+        'zh': '{{ .Site.BaseURL }}zh/'
+      };
+      
+      if (langUrls[detectedLang]) {
+        // 检查是否已经手动选择过语言（通过localStorage）
+        const userChoice = localStorage.getItem('language-choice');
+        if (!userChoice) {
+          // 自动跳转到检测到的语言
+          window.location.href = langUrls[detectedLang];
+        }
+      }
+    }
+  }
+}
+
+// 语言切换按钮点击事件
+document.addEventListener('DOMContentLoaded', function() {
+  const langButtons = document.querySelectorAll('.lang-btn');
+  
+  langButtons.forEach(button => {
+    button.addEventListener('click', function(e) {
+      e.preventDefault();
+      const targetLang = this.getAttribute('data-lang');
+      
+      // 保存用户的语言选择
+      localStorage.setItem('language-choice', targetLang);
+      
+      // 跳转到对应语言页面
+      const currentPath = window.location.pathname;
+      const currentLang = '{{ .Site.Language.Lang }}';
+      
+      let targetUrl;
+      if (targetLang === 'en') {
+        // 切换到英文
+        if (currentLang === 'zh') {
+          // 从中文路径切换到英文路径
+          if (currentPath.startsWith('/zh/')) {
+            targetUrl = currentPath.replace('/zh/', '/');
+          } else {
+            targetUrl = currentPath;
+          }
+        } else {
+          targetUrl = currentPath;
+        }
+      } else {
+        // 切换到中文
+        if (currentLang === 'en') {
+          // 从英文路径切换到中文路径
+          if (!currentPath.startsWith('/zh/')) {
+            targetUrl = '/zh' + currentPath;
+          } else {
+            targetUrl = currentPath;
+          }
+        } else {
+          targetUrl = currentPath;
+        }
+      }
+      
+      window.location.href = targetUrl;
+    });
+  });
+  
+  // 页面加载时检测浏览器语言
+  detectBrowserLanguage();
+});
+</script>
+
+<style>
+.language-switcher {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 8px;
+  padding: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.language-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.lang-btn {
+  padding: 6px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.lang-btn:hover {
+  background: #f0f0f0;
+  border-color: #999;
+  text-decoration: none;
+  color: #333;
+}
+
+.lang-btn.active {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.lang-btn.active:hover {
+  background: #0056b3;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .language-switcher {
+    top: 10px;
+    right: 10px;
+  }
+  
+  .lang-btn {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+}
+</style>
+{{ end }}
